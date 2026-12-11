@@ -10,7 +10,7 @@ permalink: /gallery/
       <a href="{{ site.url }}{{ site.baseurl }}/images/gal/a80.jpg" data-lightbox="gallery" class="gallery-link">
         <img src="{{ site.url }}{{ site.baseurl }}/images/gal/a80.jpg" class="img-responsive" width="100%" alt="Description 1">
       </a>
-      <p>2026 AICompS 발표 및 우수 논문상 수상 (Aymen Fatima)</p>
+      <p>2026 AICompS 논문 발표 및 우수 논문상 수상 (Aymen Fatima)</p>
     </div>
   </div>
   <div class="col-sm-6 clearfix gallery-item">
