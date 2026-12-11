@@ -152,6 +152,13 @@ permalink: /
 <figure class="fourth mou-logos">
 </figure>
 
+<style media="(scripting: enabled)">
+  .logo-track:not(.is-ready) {
+    visibility: hidden;
+    animation-play-state: paused;
+  }
+</style>
+
 <div class="logo-container">
   <div class="logo-track">
   <div class="logo-item"><img class="logo-image" src="{{ site.url }}{{ site.baseurl }}/images/logopic/etri.png" ></div>
@@ -224,3 +231,10 @@ permalink: /
     }
   }
 </style>
+
+<script>
+  const logoTrack = document.querySelector('.logo-track');
+  const logoImages = logoTrack.querySelectorAll('img');
+  Promise.allSettled(Array.from(logoImages, img => img.decode()))
+    .then(() => logoTrack.classList.add('is-ready'));
+</script>
